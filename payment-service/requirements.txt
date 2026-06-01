@@ -1,0 +1,21 @@
+# Main Django framework
+Django==5.0.4
+
+# Turns Django into REST APIs
+djangorestframework==3.15.1
+
+# PostgreSQL database driver
+# Lets Django communicate with postgres
+psycopg2-binary==2.9.9
+
+# Kafka producer + consumer library
+# WHY confluent-kafka instead of kafka-python?
+# Faster, production-grade, officially maintained
+confluent-kafka==2.3.0
+
+# Redis/Valkey cache backend for Django
+django-redis==5.4.0
+
+# Read environment variables cleanly
+django-environ==0.11.2
+
